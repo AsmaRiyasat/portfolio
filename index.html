@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!--box Icon-->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+    <!--custom css-->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--hEADER SECTION-->
+    <header class="header">
+        <a href="#" class="logo">Portfolio</a>
+
+        <i class='bx bx-menu' id="menu-icon"></i>
+        
+        <nav class="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Servivces</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#contact">Contact</a>
+
+        </nav>
+    </header>
+    
+    <!--Home Section Design-->
+    <section class="home" id="home">
+        <div class="home-content">
+            <h3>Hi,It's Me </h3>
+            <h1>Asma</h1>
+            <h3>And I'm a <span class="multiple-text"></span></h3>
+            <p>Full Stack Web Developer focused on building clean, scalable apps with a touch of AI and automation to solve real-world problems.</p>
+           
+            <div class="social-media">
+              <a href="https://www.linkedin.com/in/asma-riyasat-019271278/" target="_blank"><i class='bx bxl-linkedin'></i></a>
+              <a href="http://www.github.com/AsmaRiyasat" target="_blank"><i class='bx bxl-github'></i></a>
+              <a href="mailto:asma.riyasat890@gmail.com"><i class='bx bx-envelope'></i></a>
+            </div>
+            
+
+            <a href="assets/AsmaCV.pdf" target="_blank" class="btn">View CV</a>
+
+        </div>
+
+        <div class="home-img">
+            <img src="images/main.png" alt="">
+        </div>
+
+        
+    </section>
+
+    <!--About section Design-->
+    <section class="about" id="about">
+        <div class="about-img">
+            <img src="images/main.png" alt="">
+        </div>
+        <div class="about-content">
+            <h2 class="heading">About <span>Me</span></h2>
+            <h3>Web Developer</h3>
+            <p>I enjoy solving complex problems through code and building applications that make a difference. With hands-on experience in AI integration, dynamic UI design, and cloud deployment, I’ve developed intelligent web apps that  summarize content, and support live updates.</p>
+            <a href="skills.html" class="btn">Read More</a>
+        </div>
+    </section>
+
+    <!--Services Section Design-->
+
+    <section class="services" id="services">
+        <h2 class="heading">My <span>Services</span></h2>
+    
+        <div class="services-container">
+            <!-- Web Development -->
+            <div class="services-box">
+                <i class='bx bx-code-alt'></i>
+                <h3>Web Development</h3>
+                <p>Versatile Full Stack Developer specializing in modern web technologies like Next.js, ASP.NET Core, and Supabase. Passionate about creating scalable applications, integrating AI features, and automating workflows that solve real business challenges.</p>
+                <a href="http://www.github.com/AsmaRiyasat" class="btn">Read More</a>
+            </div>
+    
+            <!-- Java Programming -->
+            <!--<div class="services-box">
+                <i class='bx bxl-java'></i>
+                <h3>Java Programming</h3>
+                <p>I build Java-based programs and logic-driven solutions for assignments, data processing, and basic project needs using OOP concepts and clean structure.</p>
+                <a href="#" class="btn">Read More</a>
+            </div>-->
+        </div>
+    </section>
+
+    <!--Portfolio Design-->
+
+    <section class="portfolio" id="portfolio">
+        <h2 class="heading">Latest <span>Project</span></h2>
+    
+        <!-- One container to hold all portfolio boxes -->
+        <div class="portfolio-container">
+            
+            <div class="portfolio-box">
+              <img src="images/BlogSummary.jpg" alt="">
+              <div class="portfolio-layer">
+                 <h4>Blog Summariser</h4>
+                 <p>The Blog Summariser project extracts full blog content, generates a concise English summary, and provides an Urdu translation for quick understanding.</p>
+                 <div class="portfolio-links">
+                   <a href="https://github.com/AsmaRiyasat/Nexium_Asma_Assignment2?authuser=0" target="_blank" title="GitHub"><i class='bx bxl-github'></i></a>
+                   <a href="https://assignment-2-g82r40744-asmas-projects-2b260782.vercel.app/?authuser=0" target="_blank" title="Live Demo"><i class='bx bx-link-external'></i></a>
+                 </div>
+                </div>
+            </div>
+            <!--New cahnges-->
+            <div class="portfolio-box">
+              <img src="images/rGenerator2.png" alt="">
+              <div class="portfolio-layer">
+                 <h4>Recipe Generator AI</h4>
+                 <p>The Recipe Generator project creates personalized recipes based on user input, offering quick and easy cooking ideas tailored to ingredients or preferences.</p>
+                 <div class="portfolio-links">
+                   <a href="https://github.com/AsmaRiyasat/nexium_asmariyasat_AIrecipe_generator?authuser=0" target="_blank" title="GitHub"><i class='bx bxl-github'></i></a>
+                   <a href="https://nexium-asmariyasat-a-irecipe-git-49d0cc-asmas-projects-2b260782.vercel.app/?authuser=0" target="_blank" title="Live Demo"><i class='bx bx-link-external'></i></a>
+                 </div>
+                </div>
+            </div>
+
+            <div class="portfolio-box">
+              <img src="images/FurnitureEmporium.jpg" alt="">
+              <div class="portfolio-layer">
+                 <h4>Furniture Emporium</h4>
+                 <p>The Furniture Emporium project is an e-commerce web application that allows users to browse, manage, and purchase furniture, with admin controls for product management.</p>
+                 <div class="portfolio-links">
+                   <a href="https://github.com/AsmaRiyasat/FurnitureEmporium" target="_blank" title="GitHub"><i class='bx bxl-github'></i></a>
+                   
+                 </div>
+                </div>
+            </div>
+
+            
+        </div>
+    </section>
+    <!--Contact section-->
+
+    <!-- <section class="contact" id="contact">
+        <h2 class="heading">Contact <span>Me!</span></h2>
+
+        <form action="#">
+            <div class="input-box">
+               <input type="text" placeholder="Full Name">
+               <input type="text" placeholder="Email Address">
+            </div>
+            <div class="input-box">
+                <input type="number" placeholder="Mobile Number">
+                <input type="text" placeholder="Email Subject">
+            </div>
+            <textarea name="" id="" cols="30" rows="10" placeholder="Your Message"></textarea>
+            <input type="submit" value="Send Message" class="btn">
+        </form>
+        
+
+    </section> -->
+    <!-- Contact Section -->
+
+   <section class="contact" id="contact">
+    <h2 class="heading">Contact <span>Me!</span></h2>
+
+  <!-- Contact Info -->
+  <div class="contact-info" style="text-align: center; margin-bottom: 3rem;">
+    <p style="font-size: 1.8rem;">
+      📧 <strong>Email:</strong>
+      <a href="mailto:asma.riyasat890@gmail.com" style="color: var(--main-color);">
+        asma.riyasat890@gmail.com
+      </a>
+    </p>
+    <p style="font-size: 1.8rem;">
+      📞 <strong>Phone:</strong>
+      <a href="tel:+923247544171" style="color: var(--main-color);">
+        +92 324 754 4171
+      </a>
+    </p>
+  </div>
+
+  <!-- Simplified Email Trigger Form -->
+  <form
+    onsubmit="event.preventDefault(); window.location.href = `mailto:asma.riyasat890@gmail.com?subject=${encodeURIComponent(document.getElementById('subject').value)}&body=${encodeURIComponent('Name: ' + document.getElementById('name').value + '\nEmail: ' + document.getElementById('email').value + '\nPhone: ' + document.getElementById('phone').value + '\n\nMessage:\n' + document.getElementById('message').value)}`;">
+    
+    <div class="input-box">
+      <input type="text" id="name" placeholder="Full Name" required />
+      <input type="email" id="email" placeholder="Email Address" required />
+    </div>
+
+    <div class="input-box">
+      <input type="tel" id="phone" placeholder="Mobile Number" required />
+      <input type="text" id="subject" placeholder="Email Subject" required />
+    </div>
+
+    <textarea id="message" cols="30" rows="10" placeholder="Your Message" required></textarea>
+    
+    <input type="submit" value="Send Message" class="btn" />
+  </form>
+</section>
+
+
+    <!--footer Design-->
+
+    <footer class="footer">
+        <div class="footer-text">
+            <p>
+                Copyright &copy; 2025  | All right Reserved.
+            </p>
+        </div>
+        <div class="footer-iconTop">
+            <a href="#home"><i class='bx bx-up-arrow-alt'></i></a>
+        </div>
+    </footer>
+
+    <!--scroll reveal-->
+
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <!--typed js-->
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <!--Custom js-->
+    <script src="script.js"></script>
+</body>
+</html>

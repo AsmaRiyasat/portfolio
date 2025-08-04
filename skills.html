@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Skills</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <style>
+    :root {
+      --bg-color: #1f242d;
+      --second-bg-color: #323946;
+      --text-color: #fff;
+      --main-color: #0ef;
+    }
+
+    body {
+      background: var(--bg-color);
+      color: var(--text-color);
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 2rem;
+    }
+
+    .back-btn {
+      display: inline-block;
+      background: var(--main-color);
+      color: var(--second-bg-color);
+      padding: 0.6rem 1.4rem;
+      border-radius: 2rem;
+      text-decoration: none;
+      font-size: 1.4rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 0 0.8rem var(--main-color);
+      transition: 0.3s ease;
+    }
+
+    .back-btn:hover {
+      background: var(--second-bg-color);
+      color: var(--main-color);
+      border: 1px solid var(--main-color);
+    }
+
+    h1 {
+      font-size: 4rem;
+      text-align: center;
+      margin-bottom: 1rem;
+    }
+
+    h3 {
+      text-align: center;
+      font-size: 2rem;
+      color: var(--main-color);
+      margin-bottom: 4rem;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      gap: 2rem;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .skill {
+      background: var(--second-bg-color);
+      border-radius: 1rem;
+      text-align: center;
+      padding: 1.5rem 1rem;
+      transition: 0.3s ease;
+    }
+
+    .skill:hover {
+      transform: scale(1.05);
+    }
+
+    .skill i {
+      font-size: 4rem;
+      margin-bottom: 1rem;
+    }
+
+    .skill p {
+      margin: 0;
+      font-size: 1.4rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Back to Home Button -->
+  <a href="index.html" class="back-btn">← Home</a>
+
+  <h1>Technical <span style="color: var(--main-color);">Skills</span></h1>
+  <h3>Tools, Frameworks, and Technologies I Use</h3>
+
+  <div class="skills-grid">
+    <!-- Languages -->
+    <div class="skill"><i class="devicon-html5-plain colored"></i><p>HTML5</p></div>
+    <div class="skill"><i class="devicon-css3-plain colored"></i><p>CSS3</p></div>
+    <div class="skill"><i class="devicon-javascript-plain colored"></i><p>JavaScript</p></div>
+    <div class="skill"><i class="devicon-cplusplus-plain colored"></i><p>C++</p></div>
+    <div class="skill"><i class="devicon-csharp-plain colored"></i><p>C#</p></div>
+    <div class="skill"><i class="devicon-java-plain colored"></i><p>Java</p></div>
+
+    <!-- Frameworks & Tools -->
+    <div class="skill"><i class="devicon-dot-net-plain-wordmark colored"></i><p>ASP.NET</p></div>
+    <div class="skill"><i class="devicon-bootstrap-plain colored"></i><p>Bootstrap</p></div>
+    <div class="skill"><i class="devicon-react-original colored"></i><p>React.js</p></div>
+    <div class="skill"><i class="devicon-nodejs-plain colored"></i><p>Node.js</p></div>
+    <div class="skill"><i class="devicon-express-original colored"></i><p>Express.js</p></div>
+
+    <!-- Databases -->
+    <div class="skill"><i class="devicon-microsoftsqlserver-plain colored"></i><p>SQL Server</p></div>
+    <div class="skill"><i class="devicon-mongodb-plain colored"></i><p>MongoDB</p></div>
+
+    <!-- Tools -->
+    <div class="skill"><i class="devicon-git-plain colored"></i><p>Git</p></div>
+    <div class="skill"><i class="devicon-github-original colored"></i><p>GitHub</p></div>
+    
+    <div class="skill"><i class="devicon-jira-plain colored"></i><p>Jira</p></div>
+    <div class="skill"><i class="fas fa-gear"></i><p>n8n</p></div>
+  </div>
+
+</body>
+</html>
